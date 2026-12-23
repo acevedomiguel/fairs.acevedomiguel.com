@@ -1,0 +1,14 @@
+index.html
+  h_e179a2b614d4a3 46,59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a0928c55de27eea2243ab5bf0e01a7c433ce0525",
+  "prompts": {},
+  "humans": {
+    "h_e179a2b614d4a3": {
+      "author": "Miguel Angel Acevedo <acevedomiguel@gmail.com>"
+    }
+  }
+}
