@@ -1,0 +1,26 @@
+.gitignore
+  h_e179a2b614d4a3 1-12
+README.md
+  h_e179a2b614d4a3 1-27
+hk/app.js
+  h_e179a2b614d4a3 1-35
+hk/index.html
+  h_e179a2b614d4a3 1-230
+index.html
+  h_e179a2b614d4a3 1-84
+robots.txt
+  h_e179a2b614d4a3 1-2
+styles.css
+  h_e179a2b614d4a3 1-503
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "09db4af2c4fcab8086023439df91476d7b1a2ed2",
+  "prompts": {},
+  "humans": {
+    "h_e179a2b614d4a3": {
+      "author": "Miguel Angel Acevedo <acevedomiguel@gmail.com>"
+    }
+  }
+}
