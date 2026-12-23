@@ -1,0 +1,16 @@
+hk/index.html
+  h_e179a2b614d4a3 11,16,18,223,228
+index.html
+  h_e179a2b614d4a3 11,16,18,51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "82a76a355ef37744ee2fd1c951f10756921974b1",
+  "prompts": {},
+  "humans": {
+    "h_e179a2b614d4a3": {
+      "author": "Miguel Angel Acevedo <acevedomiguel@gmail.com>"
+    }
+  }
+}
